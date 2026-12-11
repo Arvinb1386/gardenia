@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Elsie", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display-fa: "Amiri", "Vazirmatn", Georgia, serif;
+  --font-sans-fa: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-sage: #969a7c;
+  --color-sage-soft: #c5caa0;
+  --color-forest: #172214;
+  --color-gallery: #eeeeee;
+  --color-terracotta: #e0884a;
+  --color-apricot: #fb9d5a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  html[lang="fa"] {
+    font-family: var(--font-sans-fa);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+html[lang="fa"] .font-display {
+  font-family: var(--font-display-fa);
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.34;
+}
+
+/* Delicate horizontal architectural editorial lines matching the video sections */
+.bg-gardenia-sage-lines {
+  background-color: #969a7c;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(255, 255, 255, 0.065) 35px,
+    rgba(255, 255, 255, 0.065) 36px
+  );
+}
+
+.bg-gardenia-orange-lines {
+  background-color: #e99050;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      rgba(255, 255, 255, 0.075) 35px,
+      rgba(255, 255, 255, 0.075) 36px
+    ),
+    linear-gradient(112deg, #df8547 0%, #ee9250 52%, #fb9e5b 100%);
+}
+
+.bg-gardenia-forest-lines {
+  background-color: #172214;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 27px,
+    rgba(255, 255, 255, 0.032) 27px,
+    rgba(255, 255, 255, 0.032) 28px
+  );
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 22s linear infinite;
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-float-gentle {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}
