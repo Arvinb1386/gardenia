@@ -51,7 +51,7 @@ Explore the live interactive experience on GitHub Pages:
 <details>
 <summary>Click to view the full-page screenshot</summary>
 <br />
-<img src="docs/full-page.png" alt="Gardenia. Full Page Screenshot" width="100%" />
+<img src="docs/showcase-full.png" alt="Gardenia. Full Page Screenshot" width="100%" />
 </details>
 
 ---

@@ -53,7 +53,7 @@
 <details>
 <summary>برای مشاهده اسکرین‌شات کامل صفحه کلیک کنید</summary>
 <br />
-<img src="docs/full-page.png" alt="اسکرین‌شات کامل صفحه گاردنیا" width="100%" />
+<img src="docs/showcase-full.png" alt="اسکرین‌شات کامل صفحه گاردنیا" width="100%" />
 </details>
 
 ---
