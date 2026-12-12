@@ -6,7 +6,7 @@
   <strong>English</strong> | <a href="README.fa.md">فارسی</a>
 </p>
 
-**Editorial Botanical Plant Boutique, Interactive Garden Design, Snap Plant Identification & Care Guides (EN / FA)**
+**Editorial Botanical Plant Boutique, Interactive Garden Design, Snap Plant Identification & Care Guides**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f?style=for-the-badge&logo=github)](https://arvinb1386.github.io/gardenia/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
@@ -14,37 +14,54 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
+<br />
+
+<img src="docs/preview.png" alt="Gardenia. Hero Preview" width="100%" />
+
 </div>
 
 ---
 
 ## Live Demo
 
+Explore the live interactive experience on GitHub Pages:  
 **[https://arvinb1386.github.io/gardenia/](https://arvinb1386.github.io/gardenia/)**
 
 ---
 
-## Features
+## About the Project
 
-- **Editorial Botanical Aesthetic**: Warm sage-and-forest palette with refined typography (`Elsie`, `Plus Jakarta Sans`, `Vazirmatn`, `Amiri`) and smooth scroll-driven animations (`motion`).
-- **Bilingual (EN / FA) & RTL / LTR**: Full English and Persian support with seamless layout direction switching.
-- **Curated Plant Catalog**: Interactive plant showcase with care details, watering/light guides, and modal previews.
-- **Snap Plant Identification & Garden Tools**: Interactive plant identification experience and garden design feature sections.
+**Gardenia.** is an editorial botanical storefront and interactive garden design concept built to blend high-craft visual storytelling with practical plant-care utilities. Rather than relying on generic e-commerce templates, the interface pairs a calm sage-and-forest palette (`#969a7c` / `#172214`) with expressive display typography, layered photography, and physics-driven micro-interactions.
+
+### Design & Visual System
+- **Editorial Typography**: Combines `Elsie` and `Plus Jakarta Sans` for English with `Vazirmatn` and `Amiri` for Persian, maintaining balanced hierarchy across both scripts.
+- **Bilingual & Bidirectional (EN / FA)**: Instant language switching in the header toggles full UI copy, localized numbers/units, and `LTR` / `RTL` layout direction without page reloads.
+- **Custom Botanical Marks & Motion**: Hand-crafted SVG botanical accents (`BotanicalMarks`), intro splash transition (`IntroSplash`), and scroll-linked reveal primitives powered by `motion`.
+
+### Core Modules & Interactive Flows
+- **Hero & Quick-Stat Showcase**: Asymmetric editorial hero featuring live environmental telemetry cards (soil moisture, light exposure), video tutorial preview trigger, and community metrics.
+- **Curated Plant Catalog (`NewPlantsSection`)**: Interactive showcase of featured botanical species with quick-view details, care requirements (sunlight, watering, humidity), and modal previews.
+- **Snap Plant Identification (`SnapIdentifySection`)**: Dedicated visual section demonstrating instant plant-species recognition and community trust indicators.
+- **Garden Design Features & Interactive Modals (`GardenFeaturesSection`, `GardenModals`)**: Explores workspace greenery, care guides, and interactive contact/inquiry dialogs.
 
 ---
 
-## Getting Started
+## Full Page Preview
 
-```bash
-npm install
-npm run dev
-```
+<details>
+<summary>Click to view the full-page screenshot</summary>
+<br />
+<img src="docs/full-page.png" alt="Gardenia. Full Page Screenshot" width="100%" />
+</details>
 
-Build for production:
+---
 
-```bash
-npm run build
-```
+## Tech Stack
+
+- **UI & State**: React 19, TypeScript
+- **Styling**: Tailwind CSS v4
+- **Motion & Icons**: Motion (Framer Motion), Lucide React
+- **Build & Deployment**: Vite, GitHub Actions → GitHub Pages
 
 ---
 
